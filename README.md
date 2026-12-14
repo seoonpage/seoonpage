@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://onpage.dev"><img src="https://raw.githubusercontent.com/seoonpage/seo-mcp-server/main/assets/onpage-dev-banner.png" alt="OnPage.dev: free SEO and AI-visibility checks for AI assistants" width="720"></a>
+  <a href="https://onpage.dev"><img src="https://raw.githubusercontent.com/seoonpage/seo-mcp-server/main/assets/onpage-dev-banner.png?v=2" alt="OnPage.dev: free SEO and AI-visibility checks for AI assistants" width="720"></a>
 </p>
 
 <h1 align="center">SEO MCP server by OnPage.dev, free</h1>
