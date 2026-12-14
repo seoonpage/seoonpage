@@ -2,6 +2,8 @@
   <a href="https://onpage.dev"><img src="https://raw.githubusercontent.com/seoonpage/seo-mcp-server/main/assets/onpage-dev-banner.png" alt="OnPage.dev: free SEO and AI-visibility checks for AI assistants" width="720"></a>
 </p>
 
+<h1 align="center">OnPage.dev: free SEO MCP server</h1>
+
 <h3 align="center">The SEO scanner your AI assistant uses to fix your site itself.</h3>
 
 <p align="center">
@@ -14,7 +16,7 @@
 
 ---
 
-OnPage.dev checks pages for Google and for AI search, and gives your assistant 37 tools for 109 SEO jobs to run the whole loop: find what is wrong, write the fix, check it before deploy, ship it to WordPress or as a pull request, send the plan to the team, keep watching, and measure the traffic it won. Free, hosted, no account and no API key.
+OnPage.dev checks pages for Google and for AI search, and gives your assistant 37 tools for 116 SEO jobs to run the whole loop: find what is wrong, write the fix, check it before deploy, ship it to WordPress or as a pull request, send the plan to the team, keep watching, and measure the traffic it won. Free, hosted, no account and no API key.
 
 **Connect it in one minute.** Add this URL as a connector in Claude, ChatGPT, Cursor or VS Code:
 
